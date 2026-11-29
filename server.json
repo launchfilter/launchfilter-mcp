@@ -1,0 +1,52 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "com.launchfilter/launchfilter-mcp",
+  "title": "LaunchFilter MCP",
+  "description": "Remote MCP server for submitting SaaS and AI startups to 896 verified directories.",
+  "version": "0.1.0",
+  "websiteUrl": "https://launchfilter.com/start",
+  "repository": {
+    "url": "https://github.com/launchfilter/launchfilter-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://launchfilter.com/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "protocolVersion": "2025-06-18",
+      "documentationUrl": "https://launchfilter.com/docs/connect-your-agent",
+      "authentication": {
+        "type": "oauth2",
+        "discovery": "www-authenticate-resource-metadata",
+        "fallback": "bearer-token"
+      },
+      "tools": [
+        { "name": "whoami", "group": "account-and-products" },
+        { "name": "list_products", "group": "account-and-products" },
+        { "name": "get_product", "group": "account-and-products" },
+        { "name": "create_product", "group": "account-and-products" },
+        { "name": "update_product", "group": "account-and-products" },
+        { "name": "list_sites", "group": "catalog-and-queue" },
+        { "name": "queue_site", "group": "catalog-and-queue" },
+        { "name": "list_due", "group": "catalog-and-queue" },
+        { "name": "get_channel_playbook", "group": "catalog-and-queue" },
+        { "name": "claim", "group": "lease-and-submission-reporting" },
+        { "name": "release_claim", "group": "lease-and-submission-reporting" },
+        { "name": "renew_claim", "group": "lease-and-submission-reporting" },
+        { "name": "resume_claim", "group": "lease-and-submission-reporting" },
+        { "name": "report_result", "group": "lease-and-submission-reporting" },
+        { "name": "report_channel_intel", "group": "lease-and-submission-reporting" },
+        { "name": "report_submission", "group": "lease-and-submission-reporting" },
+        { "name": "sync_status", "group": "lease-and-submission-reporting" },
+        { "name": "create_submission_plan", "group": "scheduled-submission-plans" },
+        { "name": "set_submission_plan_schedule", "group": "scheduled-submission-plans" },
+        { "name": "run_submission_plan", "group": "scheduled-submission-plans" },
+        { "name": "confirm_submission_plan_candidates", "group": "scheduled-submission-plans" }
+      ]
+    }
+  }
+}
