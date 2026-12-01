@@ -1,9 +1,9 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.launchfilter/launchfilter",
   "title": "LaunchFilter MCP",
   "description": "Remote MCP server for submitting SaaS and AI startups to 895 verified directories.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://launchfilter.com",
   "repository": {
     "url": "https://github.com/launchfilter/launchfilter-mcp",
