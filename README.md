@@ -1,8 +1,8 @@
 # LaunchFilter MCP: Remote MCP Server for Startup Directory Submissions
 
-![Remote MCP: Streamable HTTP](https://img.shields.io/badge/Remote_MCP-Streamable_HTTP-4f46e5) ![Verified Directories: 896](https://img.shields.io/badge/Verified_Directories-896-10b981) [![License: MIT](https://img.shields.io/badge/License-MIT-64748b)](./LICENSE) ![Website: launchfilter.com](https://img.shields.io/badge/Website-launchfilter.com-1e1b4b)
+![Remote MCP: Streamable HTTP](https://img.shields.io/badge/Remote_MCP-Streamable_HTTP-4f46e5) ![Verified Directories: 895](https://img.shields.io/badge/Verified_Directories-895-10b981) [![License: MIT](https://img.shields.io/badge/License-MIT-64748b)](./LICENSE) ![Website: launchfilter.com](https://img.shields.io/badge/Website-launchfilter.com-1e1b4b)
 
-Connect Claude Code, Cursor, Claude Desktop, Windsurf, or Codex CLI to **896 verified SaaS and AI startup directories** over one remote Streamable HTTP endpoint (`https://launchfilter.com/mcp`, protocol `2025-06-18`). Filter by Domain Rating, `dofollow` link attribute, pricing, and badge rules, then run human-confirmed directory submissions from your own browser.
+Connect Claude Code, Cursor, Claude Desktop, Windsurf, or Codex CLI to **895 verified SaaS and AI startup directories** over one remote Streamable HTTP endpoint (`https://launchfilter.com/mcp`, protocol `2025-06-18`). Filter by Domain Rating, `dofollow` link attribute, pricing, and badge rules, then run human-confirmed directory submissions from your own browser.
 
 [Quick Start](#how-to-connect-launchfilter-remote-mcp-in-1-minute) · [Tool Reference](#available-mcp-tools-21-tools-across-4-groups) · [Start with LaunchFilter](https://launchfilter.com/start)
 
@@ -10,13 +10,20 @@ Connect Claude Code, Cursor, Claude Desktop, Windsurf, or Codex CLI to **896 ver
 
 ## What is LaunchFilter MCP?
 
-LaunchFilter MCP (`https://launchfilter.com/mcp`) is a remote Streamable HTTP Model Context Protocol server for startup directory submissions and SEO backlink workflows. It lets AI coding and desktop agents query 896 verified SaaS and AI directories, filter targets by Domain Rating, `dofollow` status, and free-tier availability, queue submissions, and log verifiable outcomes from your own browser session.
+LaunchFilter MCP (`https://launchfilter.com/mcp`) is a remote Streamable HTTP Model Context Protocol server for startup directory submissions and SEO backlink workflows. It lets AI coding and desktop agents query 895 verified SaaS and AI directories, filter targets by Domain Rating, `dofollow` status, and free-tier availability, queue submissions, and log verifiable outcomes from your own browser session.
 
 Built as a remote MCP server for SEO and indie launches, LaunchFilter replaces stale spreadsheets with a live startup directories database MCP that your agent can read directly:
 
 - **Zero-copy OAuth**: The first unauthenticated call returns `401` and opens browser approval automatically: no API key pasting required.
 - **Human-in-the-loop safety**: LaunchFilter never stores passwords or bypasses CAPTCHAs; you confirm every form before clicking Submit.
 - **Live verified data**: Every site carries 77 audited fields separating `dofollow`, `nofollow`, `mixed`, `unverified`, and badge requirements.
+
+---
+
+## Plans
+
+- **Free**: create a product at [launchfilter.com/start](https://launchfilter.com/start) and submit to 10 directories without a card.
+- **Lifetime**: pay **$79 once** (regular $99) and unlock all 895 audited directories, every future directory addition, and unlimited MCP submissions. No subscription, no renewal.
 
 ---
 
@@ -101,7 +108,7 @@ LaunchFilter MCP (`launchfilter-mcp` `0.1.0`) exposes 21 tools across four group
 | Tool Group | Count | Tools | Purpose |
 |---|---:|---|---|
 | **Account & Products** | 5 | `whoami`, `list_products`, `get_product`, `create_product`, `update_product` | Check signed-in account, active plan, open claims, and structured product profiles used to prefill directory forms. |
-| **Catalog & Queue** | 4 | `list_sites`, `queue_site`, `list_due`, `get_channel_playbook` | Search the 896-site catalog by DR, link type, fee, and badge rules; queue targets and read site-specific playbooks. |
+| **Catalog & Queue** | 4 | `list_sites`, `queue_site`, `list_due`, `get_channel_playbook` | Search the 895-site catalog by DR, link type, fee, and badge rules; queue targets and read site-specific playbooks. |
 | **Lease & Submission Reporting** | 8 | `claim`, `release_claim`, `renew_claim`, `resume_claim`, `report_result`, `report_channel_intel`, `report_submission`, `sync_status` | Lock one directory at a time, handle pauses or retries, record `submitted`/`listed`/`blocked`/`rejected` outcomes, and verify live listings later. |
 | **Scheduled Submission Plans** | 4 | `create_submission_plan`, `set_submission_plan_schedule`, `run_submission_plan`, `confirm_submission_plan_candidates` | Build recurring launch batches, set cadence, confirm candidate sites, and execute paced directory runs. |
 
@@ -114,22 +121,21 @@ LaunchFilter MCP (`launchfilter-mcp` `0.1.0`) exposes 21 tools across four group
 
 ---
 
-## Verified Startup Directory Dataset Snapshot (896 Sites)
+## Verified Startup Directory Dataset Snapshot (895 Sites)
 
-Every metric below comes directly from LaunchFilter's audited 896-site master catalog and public `/api/lf-stats` endpoint rather than scraped third-party lists. Whether you need a free dofollow startup directories MCP filter or a no badge startup directories list, every field is explicitly labeled so agents never confuse unverified entries with confirmed links.
+Every metric below comes directly from LaunchFilter's audited 895-site master catalog and public `/api/lf-stats` endpoint rather than scraped third-party lists. Whether you need a free dofollow startup directories MCP filter or a no badge startup directories list, every field is explicitly labeled so agents never confuse unverified entries with confirmed links.
 
 | Metric | Verified Value | Audit Scope & Notes |
 |---|---:|---|
-| **Total verified sites** | **896** | `851` directories, `22` launch platforms, `14` marketplaces, `7` community forums, `2` media/blogs; `77` fields per site. |
-| **Sites with a public submission path** | **853** | Sites whose `submit_mode` is not `none` or `unknown` (ready for catalog filtering and queueing). |
-| **Free submission paths (Free + Freemium)** | **654** | `147` completely free + `507` freemium with a free tier (`210` paid-only, `32` unknown). See [free startup directories](https://launchfilter.com/lists/free-startup-directories). |
-| **Verified `dofollow` sites** | **545 (71.5%)** | `71.5%` of the `762` sites with a resolved dofollow/nofollow verdict; separately tracks `217` `nofollow`, `49` `mixed`, and `85` `unverified` (never counted as `dofollow`). |
-| **Free / Freemium + `dofollow` overlap** | **387** | Highest-leverage pool for bootstrapped launches. Explore [free dofollow directories](https://launchfilter.com/lists/free-dofollow-directories). |
-| **No badge required** | **499** | Explicitly audited `badge_required = no` (`186` sites explicitly require a badge). |
-| **Measured Domain Rating (DR)** | **884** | `98.7%` DR coverage across the verified catalog. |
-| **Public web forms / Median review time** | **546 / 5 days** | `546` sites use `own_form`; `289` require an account (`requires_account`). Median review is `5` days (`29` days P75). |
+| **Total verified sites** | **895** | `849` directories, `21` launch platforms, `9` marketplaces, `7` community forums, `5` integration marketplaces, `4` data platforms; `77` fields per site. |
+| **Sites with a public submission form** | **852** | `43` audited sites expose a form that could not be reached during the audit and are never counted as verified submittable. |
+| **Free submission paths (Free + Freemium)** | **651** | `151` completely free + `500` freemium with a free tier (`211` paid-only, `33` unknown). See [free startup directories](https://launchfilter.com/lists/free-startup-directories). |
+| **Verified `dofollow` sites** | **543 (71.4%)** | `71.4%` of the `761` sites with a resolved dofollow/nofollow verdict; separately tracks `218` `nofollow`, `48` `mixed`, and `86` `unverified` (never counted as `dofollow`). |
+| **No badge required** | **535** | Explicitly audited `badge_required = no` (`212` sites explicitly require a badge, `300` carry a conditional backlink ask). |
+| **Measured Domain Rating (DR)** | **883** | `98.7%` DR coverage across the verified catalog. |
+| **Public web forms / Median review time** | **852 / 5 days** | `852` sites expose a public form; median review is `5` days (`28` days P75). |
 
-You can inspect every filter and site attribute interactively before connecting an agent: [browse the 896 verified directories](https://launchfilter.com/directories) directly in your browser.
+You can inspect every filter and site attribute interactively before connecting an agent: [browse the 895 verified directories](https://launchfilter.com/directories) directly in your browser.
 
 ---
 
@@ -145,7 +151,7 @@ The AI agent cannot submit automatically without your approval or bypass CAPTCHA
 
 ### How is LaunchFilter MCP different from manual submission agencies?
 
-LaunchFilter MCP gives you full data transparency and local browser execution instead of opaque agency spreadsheets. Manual agencies often bundle dead or `nofollow` sites without proof, whereas this MCP server for backlinks exposes 896 sites' audited DR, `rel`, fee, and badge fields and logs every outcome in a verifiable submission ledger. Compare [Product Hunt alternatives](https://launchfilter.com/compare/product-hunt-alternatives) alongside directory runs.
+LaunchFilter MCP gives you full data transparency and local browser execution instead of opaque agency spreadsheets. Manual agencies often bundle dead or `nofollow` sites without proof, whereas this MCP server for backlinks exposes 895 sites' audited DR, `rel`, fee, and badge fields and logs every outcome in a verifiable submission ledger. Compare [Product Hunt alternatives](https://launchfilter.com/compare/product-hunt-alternatives) alongside directory runs.
 
 ### Why do I get HTTP 405 on GET /mcp?
 
@@ -153,7 +159,7 @@ Receiving `HTTP 405` on `GET /mcp` is expected behavior for LaunchFilter's remot
 
 ### Can I browse the verified directory list before connecting MCP?
 
-You can browse all 896 verified directories anonymously before connecting an MCP client. Open `launchfilter.com/directories` to filter live listings by Domain Rating, `dofollow` status, pricing, and badge rules, review curated free and `dofollow` lists, or start a quick product profile at `launchfilter.com/start` before wiring Claude, Cursor, Windsurf, or Codex to the remote endpoint.
+You can browse all 895 verified directories anonymously before connecting an MCP client. Open `launchfilter.com/directories` to filter live listings by Domain Rating, `dofollow` status, pricing, and badge rules, review curated free and `dofollow` lists, or start a quick product profile at `launchfilter.com/start` before wiring Claude, Cursor, Windsurf, or Codex to the remote endpoint.
 
 ---
 

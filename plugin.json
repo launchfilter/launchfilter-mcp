@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "launchfilter",
+  "version": "1.0.0",
+  "description": "Filter 895 audited startup, SaaS and AI directories for real dofollow links, then let your AI agent fill and submit each form — every live listing tracked in one ledger.",
+  "author": {
+    "name": "LaunchFilter",
+    "url": "https://launchfilter.com"
+  },
+  "homepage": "https://launchfilter.com",
+  "repository": "https://github.com/launchfilter/launchfilter-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "startup-directories",
+    "backlinks",
+    "seo",
+    "saas",
+    "ai-agent",
+    "dofollow"
+  ],
+  "extensions": {
+    "com.launchfilter": {
+      "displayName": "LaunchFilter",
+      "logo": "https://launchfilter.com/logo.png",
+      "mcp": {
+        "url": "https://launchfilter.com/mcp"
+      },
+      "pricing": {
+        "freeTier": "10 directory submissions at https://launchfilter.com/start",
+        "lifetime": "USD 79 one-time (regular USD 99), no subscription"
+      }
+    }
+  }
+}
