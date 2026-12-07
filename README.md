@@ -1,172 +1,68 @@
-# LaunchFilter MCP: Remote MCP Server for Startup Directory Submissions
+# LaunchFilter MCP
 
-![Remote MCP: Streamable HTTP](https://img.shields.io/badge/Remote_MCP-Streamable_HTTP-4f46e5) ![Verified Directories: 895](https://img.shields.io/badge/Verified_Directories-895-10b981) [![License: MIT](https://img.shields.io/badge/License-MIT-64748b)](./LICENSE) ![Website: launchfilter.com](https://img.shields.io/badge/Website-launchfilter.com-1e1b4b)
+Stateless Model Context Protocol (MCP) server for querying 766 audited startup directories and 56 non-directory product ecosystems.
 
-Connect Claude Code, Cursor, Claude Desktop, Windsurf, or Codex CLI to **895 verified SaaS and AI startup directories** over one remote Streamable HTTP endpoint (`https://launchfilter.com/mcp`, protocol `2025-06-18`). Filter by Domain Rating, `dofollow` link attribute, pricing, and badge rules, then run human-confirmed directory submissions from your own browser.
+Use it inside Claude Desktop, Claude Code, Cursor, or any MCP-compatible client to filter out dead directories, template clone farms, and mandatory badge traps before you launch.
 
-[Quick Start](#how-to-connect-launchfilter-remote-mcp-in-1-minute) · [Tool Reference](#available-mcp-tools-21-tools-across-4-groups) · [Start with LaunchFilter](https://launchfilter.com/start)
+- Interactive 2026 Audit Report: https://launchfilter.com/reports/directory-audit-2026
+- Free Directory Trap Checker: https://launchfilter.com/tools/directory-checker
+- Remote MCP Endpoint: `https://mcp.launchfilter.com/mcp`
 
----
+## Why this exists
 
-## What is LaunchFilter MCP?
+Most "top 100 startup directory" spreadsheets are outdated. In our 2026 audit of 766 unique launch channels:
 
-LaunchFilter MCP (`https://launchfilter.com/mcp`) is a remote Streamable HTTP Model Context Protocol server for startup directory submissions and SEO backlink workflows. It lets AI coding and desktop agents query 895 verified SaaS and AI directories, filter targets by Domain Rating, `dofollow` status, and free-tier availability, queue submissions, and log verifiable outcomes from your own browser session.
+- **185 sites (24.2%)** belong to 31 shared-template clone networks.
+- **159 of 672 tracked sites (23.7%)** lost at least 55% of their organic search traffic between May and October 2026.
+- **285 sites (37.2%)** enforce a mandatory footer badge or reciprocal backlink (212 require a badge, 249 require a backlink).
+- **295 channels (38.5%)** pass as a verified clean, no-badge pool (89 with DR 40+, 131 dofollow).
 
-Built as a remote MCP server for SEO and indie launches, LaunchFilter replaces stale spreadsheets with a live startup directories database MCP that your agent can read directly:
+Alongside traditional directories, v2.0 covers **56 non-directory ecosystems** (including 24+ newly audited free, no-badge marketplaces):
 
-- **Zero-copy OAuth**: The first unauthenticated call returns `401` and opens browser approval automatically: no API key pasting required.
-- **Human-in-the-loop safety**: LaunchFilter never stores passwords or bypasses CAPTCHAs; you confirm every form before clicking Submit.
-- **Live verified data**: Every site carries 77 audited fields separating `dofollow`, `nofollow`, `mixed`, `unverified`, and badge requirements.
+1. **Developer & Cloud Marketplaces:** GitHub Marketplace, Stripe App Marketplace, Vercel Marketplace, Supabase Partners, Slack App Directory, Notion Integrations, Figma Community, Raycast Store, VS Code Marketplace, Linear Integrations, Canva Apps.
+2. **Automation & Browser Stores:** Zapier, n8n, Obsidian Community Plugins, WordPress Plugins, Discord App Directory, Microsoft Edge Add-ons, Firefox Add-ons, Chrome Web Store.
+3. **AI & MCP Ecosystems:** ChatGPT GPT Store / Apps, Claude Connectors, Official MCP Registry, Awesome MCP Servers, Glama, MCP.so, Cursor Directory, Rakazo, MCPMarket, OpenTools.
 
----
+## Available tools (4 stateless tools)
 
-## Plans
+| Tool | What it does |
+|---|---|
+| `list_sites` | Filter the 766 audited channels by DR, link rel (`dofollow`/`nofollow`), pricing (`free`/`freemium`/`paid`), badge/backlink policy, clone cluster exclusion, and category. |
+| `get_channel_playbook` | Return exact submission URL, HTTP status, pricing notes, approval time, and badge/backlink rules for a specific host. |
+| `create_submission_plan` | Generate a prioritized, deduplicated launch plan tailored to a product type and budget, excluding the 185 clone-network sites and 285 badge/backlink traps. |
+| `whoami` | Check server health, endpoint version, and dataset metadata. |
 
-- **Free**: create a product at [launchfilter.com/start](https://launchfilter.com/start) and submit to 10 directories without a card.
-- **Lifetime**: pay **$79 once** (regular $99) and unlock all 895 audited directories, every future directory addition, and unlimited MCP submissions. No subscription, no renewal.
+## Quick setup
 
----
+### Claude Desktop / Cursor / Windsurf
 
-## How to Connect LaunchFilter Remote MCP in 1 Minute
-
-To connect any MCP client to LaunchFilter, point it at the single remote endpoint `https://launchfilter.com/mcp`, which serves JSON-RPC 2.0 over `POST` using Streamable HTTP (`2025-06-18`) with no local server, repository clone, or Node.js runtime required.
-
-### Claude Code (CLI)
-
-Use this command to submit a startup to directories with Claude Code:
-
-```bash
-claude mcp add --transport http launchfilter https://launchfilter.com/mcp
-```
-
-### Claude Desktop
-
-Open **Settings → Connectors → Add custom connector** and enter `https://launchfilter.com/mcp`. If you configure Claude Desktop via JSON, add:
+Add this to your MCP config file:
 
 ```json
 {
   "mcpServers": {
     "launchfilter": {
-      "type": "http",
-      "url": "https://launchfilter.com/mcp"
+      "url": "https://mcp.launchfilter.com/mcp"
     }
   }
 }
 ```
 
-### Cursor
+### Example prompts
 
-Add LaunchFilter as a Cursor MCP server for SaaS launch workflows in `.cursor/mcp.json` or `~/.cursor/mcp.json`:
+- "Use launchfilter to list 15 free, no-badge, dofollow channels with DR >= 40 that are not part of a clone network."
+- "Use launchfilter to get the submission playbook for github.com, vercel.com, and glama.ai."
+- "Use launchfilter to create a zero-budget launch plan for an open-source developer CLI."
 
-```json
-{
-  "mcpServers": {
-    "launchfilter": {
-      "url": "https://launchfilter.com/mcp"
-    }
-  }
-}
-```
+## Free web tools (no login required)
 
-### Codex CLI
+- **Directory Audit Report (2026):** https://launchfilter.com/reports/directory-audit-2026
+- **Directory Trap Checker:** https://launchfilter.com/tools/directory-checker (one-click examples: `startupbuffer.com`, `trustiner.com`, `stackshare.io`)
 
-Register the Codex CLI directory submission MCP with one command:
+## Corrections and data updates
 
-```bash
-codex mcp add launchfilter --url https://launchfilter.com/mcp
-```
+If you maintain a directory or marketplace listed in LaunchFilter and want to report an outdated field (for example, removed badge requirement or updated submission URL), open an issue in this repository with the domain and evidence URL.
 
-Or add the server block directly to `~/.codex/config.toml`:
+## License
 
-```toml
-[mcp_servers.launchfilter]
-url = "https://launchfilter.com/mcp"
-```
-
-### Windsurf (Generic Remote HTTP MCP Config)
-
-Add the generic Streamable HTTP configuration to `~/.codeium/windsurf/mcp_config.json`:
-
-```json
-{
-  "mcpServers": {
-    "launchfilter": {
-      "serverUrl": "https://launchfilter.com/mcp"
-    }
-  }
-}
-```
-
-Pure terminal agents such as Claude Code and Codex CLI need local browser control to fill web forms. Pair them with `cua-driver` in your desktop session, or read the [full 12-client MCP setup guide](https://launchfilter.com/docs/connect-your-agent) for client-specific instructions and troubleshooting.
-
----
-
-## Available MCP Tools (21 Tools Across 4 Groups)
-
-LaunchFilter MCP (`launchfilter-mcp` `0.1.0`) exposes 21 tools across four groups covering product profiles, catalog filtering and queueing, claim-leased submission reporting, and scheduled submission plans. Together they give an automated directory submission AI agent a complete, auditable submit-and-verify loop.
-
-| Tool Group | Count | Tools | Purpose |
-|---|---:|---|---|
-| **Account & Products** | 5 | `whoami`, `list_products`, `get_product`, `create_product`, `update_product` | Check signed-in account, active plan, open claims, and structured product profiles used to prefill directory forms. |
-| **Catalog & Queue** | 4 | `list_sites`, `queue_site`, `list_due`, `get_channel_playbook` | Search the 895-site catalog by DR, link type, fee, and badge rules; queue targets and read site-specific playbooks. |
-| **Lease & Submission Reporting** | 8 | `claim`, `release_claim`, `renew_claim`, `resume_claim`, `report_result`, `report_channel_intel`, `report_submission`, `sync_status` | Lock one directory at a time, handle pauses or retries, record `submitted`/`listed`/`blocked`/`rejected` outcomes, and verify live listings later. |
-| **Scheduled Submission Plans** | 4 | `create_submission_plan`, `set_submission_plan_schedule`, `run_submission_plan`, `confirm_submission_plan_candidates` | Build recurring launch batches, set cadence, confirm candidate sites, and execute paced directory runs. |
-
-### Typical 4-Step Agent Workflow
-
-1. Call `whoami` to verify authentication, plan status, and any open claims or waiting items.
-2. Call `list_sites` to filter matching targets, then `queue_site` to add selected directories to your product queue.
-3. Call `claim` to lock one queued site, fill the submission form in your local browser, and confirm before clicking Submit.
-4. Call `report_result` right after submission, then run `sync_status` later to verify whether `submitted` entries have turned `listed`.
-
----
-
-## Verified Startup Directory Dataset Snapshot (895 Sites)
-
-Every metric below comes directly from LaunchFilter's audited 895-site master catalog and public `/api/lf-stats` endpoint rather than scraped third-party lists. Whether you need a free dofollow startup directories MCP filter or a no badge startup directories list, every field is explicitly labeled so agents never confuse unverified entries with confirmed links.
-
-| Metric | Verified Value | Audit Scope & Notes |
-|---|---:|---|
-| **Total verified sites** | **895** | `849` directories, `21` launch platforms, `9` marketplaces, `7` community forums, `5` integration marketplaces, `4` data platforms; `77` fields per site. |
-| **Sites with a public submission form** | **852** | `43` audited sites expose a form that could not be reached during the audit and are never counted as verified submittable. |
-| **Free submission paths (Free + Freemium)** | **651** | `151` completely free + `500` freemium with a free tier (`211` paid-only, `33` unknown). See [free startup directories](https://launchfilter.com/lists/free-startup-directories). |
-| **Verified `dofollow` sites** | **543 (71.4%)** | `71.4%` of the `761` sites with a resolved dofollow/nofollow verdict; separately tracks `218` `nofollow`, `48` `mixed`, and `86` `unverified` (never counted as `dofollow`). |
-| **No badge required** | **535** | Explicitly audited `badge_required = no` (`212` sites explicitly require a badge, `300` carry a conditional backlink ask). |
-| **Measured Domain Rating (DR)** | **883** | `98.7%` DR coverage across the verified catalog. |
-| **Public web forms / Median review time** | **852 / 5 days** | `852` sites expose a public form; median review is `5` days (`28` days P75). |
-
-You can inspect every filter and site attribute interactively before connecting an agent: [browse the 895 verified directories](https://launchfilter.com/directories) directly in your browser.
-
----
-
-## Frequently Asked Questions
-
-### Does LaunchFilter MCP require pasting an API key?
-
-LaunchFilter MCP does not require pasting an API key: it uses a Streamable HTTP MCP server OAuth flow by default. The first unauthenticated request receives `401` with `WWW-Authenticate: Bearer` discovery metadata and opens browser approval, keeping tokens out of shell history and config files. For non-OAuth scripts, you can issue up to 3 revocable Bearer keys per account.
-
-### Can the AI agent submit automatically without my approval or bypass CAPTCHAs?
-
-The AI agent cannot submit automatically without your approval or bypass CAPTCHAs: LaunchFilter MCP is built as a human-in-the-loop AI directory submission tool. It never stores passwords or submits behind your back. Your agent handles catalog filtering, queue leasing, form prefill, and status logging, while login walls, payment gates, CAPTCHAs, and the final Submit click stay under your direct confirmation.
-
-### How is LaunchFilter MCP different from manual submission agencies?
-
-LaunchFilter MCP gives you full data transparency and local browser execution instead of opaque agency spreadsheets. Manual agencies often bundle dead or `nofollow` sites without proof, whereas this MCP server for backlinks exposes 895 sites' audited DR, `rel`, fee, and badge fields and logs every outcome in a verifiable submission ledger. Compare [Product Hunt alternatives](https://launchfilter.com/compare/product-hunt-alternatives) alongside directory runs.
-
-### Why do I get HTTP 405 on GET /mcp?
-
-Receiving `HTTP 405` on `GET /mcp` is expected behavior for LaunchFilter's remote endpoint. The URL `https://launchfilter.com/mcp` implements Streamable HTTP and only accepts `POST` JSON-RPC 2.0 requests (`initialize`, `tools/list`, `tools/call`, `notifications/initialized`, `ping`). It does not expose a standalone `GET` Server-Sent Events stream, and `OPTIONS`, `PUT`, `DELETE`, and `HEAD` also return `405`.
-
-### Can I browse the verified directory list before connecting MCP?
-
-You can browse all 895 verified directories anonymously before connecting an MCP client. Open `launchfilter.com/directories` to filter live listings by Domain Rating, `dofollow` status, pricing, and badge rules, review curated free and `dofollow` lists, or start a quick product profile at `launchfilter.com/start` before wiring Claude, Cursor, Windsurf, or Codex to the remote endpoint.
-
----
-
-## Resources & Documentation
-
-All LaunchFilter MCP documentation, live directory filters, and onboarding flows are publicly accessible with no local install required.
-
-- [Start with LaunchFilter](https://launchfilter.com/start): Create a product profile and start submitting SaaS to directories via MCP.
-- [Connect Your Agent documentation](https://launchfilter.com/docs/connect-your-agent): Exact setup configs for 12 MCP clients, Cua Driver browser control, and error troubleshooting.
-- [MIT License](./LICENSE): Open-source metadata and documentation license for this repository.
+MIT
