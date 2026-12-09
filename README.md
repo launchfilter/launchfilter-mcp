@@ -1,5 +1,7 @@
 # LaunchFilter MCP
 
+> **Free Dataset:** Download the [Top 50 Clean No-Badge Directories CSV](./top-50-clean-no-badge-directories.csv) (sorted by DR, no login). Need all 327 clean channels in Claude/Cursor? Get the [$79 one-time MCP key](https://launchfilter.com/pricing), or book the [$199 Done-For-You 72h Sprint](https://launchfilter.com/pricing) (60–100 submissions).
+
 Stateless Model Context Protocol (MCP) server for querying 766 audited startup directories and 56 non-directory product ecosystems.
 
 Use it inside Claude Desktop, Claude Code, Cursor, or any MCP-compatible client to filter out dead directories, template clone farms, and mandatory badge traps before you launch.

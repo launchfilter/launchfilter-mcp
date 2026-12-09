@@ -1,0 +1,51 @@
+host,name,domainRating,link_value,pricing_norm,categories,submit_url,approvalTime,spam_score
+github.com,GitHub Marketplace & Awesome MCP Servers,97.0,unverified,free,dev-tools|open-source|marketplace,https://github.com/modelcontextprotocol/servers,,
+wordpress.org,WordPress.org Plugin Directory,97.0,unverified,free,marketing|open-source|marketplace,https://wordpress.org/plugins/developers/,,
+github.com/devtoolsd/awesome-devtools,Awesome DevTools,97.0,nofollow,free,dev-tools|open-source,https://github.com/devtoolsd/awesome-devtools,,
+github.com/alvinunreal/awesome-submitlist,Awesome Submitlist,97.0,nofollow,free,startup|saas|open-source,https://github.com/alvinunreal/awesome-submitlist,,
+github.com/awesome-saas/awesome-saas,Awesome SaaS,97.0,nofollow,free,saas|open-source,https://github.com/awesome-saas/awesome-saas,,
+github.com/ammohitchaprana/awesome-saas-directories,Awesome SaaS Directories,97.0,nofollow,free,saas|startup|open-source,https://github.com/ammohitchaprana/Awesome-SaaS-Directories,,
+github.com/jmedia65/awesome-ai-marketing,Awesome AI Marketing,97.0,nofollow,free,ai|marketing|open-source,https://github.com/jmedia65/awesome-ai-marketing,,
+github.com/avinash201199/awesome-startup-launch,Awesome Startup Launch,97.0,nofollow,free,startup|open-source,https://github.com/avinash201199/Awesome-Startup-Launch,,
+github.com/mmmmingos/where-to-submit-your-startup,Where to Submit Your Startup,97.0,nofollow,free,startup|saas|open-source,https://github.com/mmmmingos/where-to-submit-your-startup,,
+github.com/ibexoft/awesome-startup-tools-list,Awesome Startup Tools List,97.0,nofollow,free,startup|saas|open-source,https://github.com/Ibexoft/awesome-startup-tools-list,,
+github.com/iamcorey/awesome-indie-hacker-tools,Awesome Indie Hacker Tools,97.0,nofollow,free,startup|indie|open-source,https://github.com/iAmCorey/awesome-indie-hacker-tools,,
+github.com/jamesmurdza/awesome-ai-devtools,Awesome AI DevTools,97.0,nofollow,free,ai|dev-tools|open-source,https://github.com/jamesmurdza/awesome-ai-devtools,,
+github.com/georgezouq/awesome-saas,Awesome SaaS (georgezouq),97.0,nofollow,free,saas|open-source,https://github.com/georgezouq/awesome-saas,,
+github.com/awelist/awesome-saas,Awesome SaaS (awelist),97.0,nofollow,free,saas|open-source,https://github.com/awelist/awesome-saas,,
+github.com/punkpeye/awesome-mcp-servers,Awesome MCP Servers (punkpeye),97.0,nofollow,free,ai|dev-tools|open-source,https://github.com/punkpeye/awesome-mcp-servers,,
+github.com/lourdespaul/awesome-ai-tools-directory,Awesome AI Tools Directory,97.0,nofollow,free,ai|open-source,https://github.com/lourdespaul/awesome-ai-tools-directory,,
+github.com/e2b-dev/awesome-ai-agents,Awesome AI Agents (e2b-dev),97.0,nofollow,free,ai|dev-tools|open-source,https://github.com/e2b-dev/awesome-ai-agents,,
+microsoftedge.microsoft.com,Microsoft Edge Add-ons,96.0,unverified,free,dev-tools|productivity|marketplace,https://partner.microsoft.com/en-us/dashboard/microsoftedge/overview,,
+addons.mozilla.org,Firefox Add-ons (AMO),96.0,unverified,free,dev-tools|open-source|marketplace,https://addons.mozilla.org/developers/,,
+stripe.com,Stripe App Marketplace,95.0,unverified,free,saas|marketing|marketplace,https://docs.stripe.com/stripe-apps,,
+discord.com,Discord App Directory,95.0,unverified,free,ai|productivity|marketplace,https://discord.com/developers/applications,,
+r-indiehackers.reddit.com,r/indiehackers,95.0,nofollow,free,,https://www.reddit.com/r/indiehackers/submit,,6
+r-microsaas.reddit.com,r/microsaas,95.0,nofollow,free,,https://www.reddit.com/r/microsaas/submit,,6
+r-saas.reddit.com,r/SaaS,95.0,nofollow,free,,https://www.reddit.com/r/SaaS/submit,,6
+r-roastmystartup.reddit.com,r/roastmystartup,95.0,nofollow,free,,https://www.reddit.com/r/roastmystartup/submit,,6
+r-sideproject.reddit.com,r/SideProject,95.0,nofollow,free,,https://www.reddit.com/r/SideProject/submit,,6
+chatgpt.com,ChatGPT GPT Store & Apps,93.0,unverified,freemium,ai|marketplace,https://chatgpt.com/gpts/editor,,
+vercel.com,Vercel Marketplace,93.0,unverified,free,dev-tools|saas|marketplace,https://vercel.com/docs/integrations/create-integration,,
+canva.com,Canva Apps Marketplace,93.0,unverified,free,design|ai|marketplace,https://www.canva.com/developers/,,
+docker.com,Docker MCP Catalog,92.0,unverified,free,,https://github.com/docker/mcp-registry,"PR review, no stated timeline",
+slack.com,Slack App Directory,92.0,unverified,free,productivity|saas|marketplace,https://api.slack.com/start/distributing/public,,
+notion.so,Notion Integrations Gallery,92.0,unverified,free,productivity|saas|marketplace,https://app.notion.com/developers/connections,,
+figma.com,Figma Community Plugins,92.0,unverified,free,design|dev-tools|marketplace,https://help.figma.com/hc/en-us/articles/360040035974-Publish-files-to-the-Figma-Community,,
+supabase.com,Supabase Integrations Catalog,92.0,unverified,free,dev-tools|saas|marketplace,https://supabase.com/partners#become-a-partner,,
+marketplace.visualstudio.com,VS Code Marketplace,92.0,unverified,free,dev-tools|ai|marketplace,https://marketplace.visualstudio.com/manage,,
+zapier.com,Zapier App Directory,92.0,unverified,free,saas|productivity|marketplace,https://zapier.com/developer-platform/integrations,,
+producthunt.com,Product Hunt,92.0,nofollow,free,ai|saas|dev-tools,https://www.producthunt.com/posts/new,Same day,6
+g2.com,Business Software and Services Reviews,91.0,nofollow,freemium,saas|marketplace,https://www.g2.com/add_product_requests/new,2-4 weeks,5
+crunchbase.com,Crunchbase,91.0,nofollow,freemium,b2b|saas|indie,https://www.crunchbase.com/add-new,Not stated,7
+n8n.io,n8n Integrations & Community Nodes,90.0,unverified,free,dev-tools|ai|open-source|marketplace,https://docs.n8n.io/integrations/creating-nodes/,,
+obsidian.md,Obsidian Community Plugins,87.0,unverified,free,productivity|open-source|marketplace,https://docs.obsidian.md/Plugins/Releasing/Submit+your+plugin,,
+goodfirms.co,Goodfirms,87.0,nofollow,freemium,,https://myaccount.goodfirms.co/users/register,,3
+geekwire.com,GeekWire,86.0,unverified,freemium,tech|startup|media,https://www.geekwire.com/,,
+financesonline.com,FinancesOnline,86.0,unverified,free,b2b|saas,https://financesonline.com/add-product/,Not stated,12
+linear.app,Linear Integrations Directory,85.0,unverified,free,dev-tools|productivity|marketplace,https://docs.google.com/forms/d/e/1FAIpQLSdYKtml_JsVv-sXuP4_eiT-l-8K6IaoEQrxdAP_7w-mb1-hSQ/viewform,,
+trustradius.com,TrustRadius,85.0,dofollow,freemium,,https://www.trustradius.com/login?types=vendor&nexturl=%2Fvendoradmin&=&utm_source=WE&utm_medium=VendorWhy&utm_campaign=2019.11.VM.Website&utm_term=GetStarted,,1
+startupfa.me,Startup Fame,85.0,dofollow,free,indie|saas|ai,https://startupfa.me/login,About a week,5
+appsumo.com,AppSumo,83.0,unverified,free,saas|startup|marketplace,https://partners.appsumo.com/self-submission,~24h initial review (median ~5 days),
+f6s.com,F6S,83.0,dofollow,freemium,indie|saas|b2b|ai,https://www.f6s.com/add-software,Instant,23
+raycast.com,Raycast Store,82.0,unverified,free,dev-tools|productivity|marketplace,https://developers.raycast.com/basics/publish-an-extension,,
